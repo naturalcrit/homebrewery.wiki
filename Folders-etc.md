@@ -1,24 +1,6 @@
 Folders and Tags and Oh My!
 =============================
 
-
-## Contents (WIP)
-
-1. Previous discussions
-2. Tags vs Folders
-   1. Complications
-3. Publishing implications
-   1. Published, Public, Hidden
-4. Folders as first class mongo object
-5. Tags collated into categories/schemas
-6. URLs
-7. Patreon integration?
-8. Data structures
-   1. Folder Object
-   2. Brew.system?
-9. Roadmap
-
-
 ## Previously on Github..
 
 The feature idea of folders spawned discussions that branched into tags, and how they both interact with publishing and access.

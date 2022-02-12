@@ -1,6 +1,9 @@
 Folders and Tags and Oh My!
 =============================
 
+This is a scratch-pad work-in-progress of notes. Once the content settles down into something coherent it will be moved to a discussion.
+
+
 ## Previously on Github..
 
 The feature idea of folders spawned discussions that branched into tags, and how they both interact with publishing and access.

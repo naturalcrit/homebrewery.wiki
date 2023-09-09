@@ -4,7 +4,7 @@ Add this to your <style> setup:
 
 `<style>tab { padding-left:2em; }</style>`
 
-Then just put a <tab> where you want it to indent, and </tab> when you want that to end, like so:
+Then just put a `<tab>` where you want it to indent, and `</tab>` when you want that to end, like so:
 
 `<tab>The adventure starts with the group walking through [Redacted] in order to reach their destination of [Redacted].</tab>`
 

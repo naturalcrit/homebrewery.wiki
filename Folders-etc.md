@@ -30,7 +30,7 @@ Opening a link for a non-existant folder should trigger a 404
 a brew should be able to be in multiple folders at once  
 folders can have subfolders of their own  
 no duplicate names for folders inside the same account  
-Folder should appear in the brew title inside the share and edit pages("Examples: how to make tables")
+Folder should appear in the brew title inside the share and edit pages("Examples: how to make tables")  
 Folders should appear before any brew in the user page  
 
 
@@ -138,7 +138,7 @@ More detail:
 
 
 
-
+Old content about publishing has been moved to https://github.com/naturalcrit/homebrewery/wiki/Published---public---hidden-brews
 
 related issues and discussions
 - https://github.com/naturalcrit/homebrewery/issues/697

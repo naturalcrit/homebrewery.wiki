@@ -144,12 +144,15 @@ More detail:
 ## UI scratchings
 
 How a folder might appear in the userpage:
-![A wild folder suddenly appears](https://github.com/naturalcrit/homebrewery/assets/2605467/98c693f0-0be9-4190-9cf9-6cc7e0e7fbc1)
+![A wild folder suddenly appears](https://github.com/naturalcrit/homebrewery/assets/2605467/5c424c5e-fc51-427a-b503-0dfff0a9e6ca)
 
 notes:
+- the folder slug is displayed, and is also a link to the folder
 - a count of brews within that folder (not counting subfolders)
 - a count of immediate subfolders (not counting deeper)
 - no date created/updated metadata (likely won't be the dates that users expect, e.g. date of most recently edited brew)
+
+
 
 ## Appendix A
 

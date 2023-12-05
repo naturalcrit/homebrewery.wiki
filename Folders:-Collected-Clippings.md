@@ -274,7 +274,7 @@ see folders you created.
 
 [RESOLVED: we've since this discussion moved ahead and implemented tags]
 
-## TAGS BY INCREMENTS
+### TAGS BY INCREMENTS
 
 I think the best plan for tags to start is just an incremental release
 where we release the ability to add tags, they show up, and you can

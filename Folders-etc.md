@@ -141,6 +141,17 @@ More detail:
 - smart folders (???)
 
 
+## UI scratchings
+
+How a folder might appear in the userpage:
+![A wild folder suddenly appears](https://github.com/naturalcrit/homebrewery/assets/2605467/98c693f0-0be9-4190-9cf9-6cc7e0e7fbc1)
+
+notes:
+- a count of brews within that folder (not counting subfolders)
+- a count of immediate subfolders (not counting deeper)
+- no date created/updated metadata (likely won't be the dates that users expect, e.g. date of most recently edited brew)
+
+## Appendix A
 
 Old content about publishing has been moved to https://github.com/naturalcrit/homebrewery/wiki/Published---public---hidden-brews
 

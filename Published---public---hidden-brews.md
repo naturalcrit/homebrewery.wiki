@@ -14,7 +14,6 @@ That way a creator can stash GM-eyes-only docs in e.g. `/user/erics/friday-game`
 
 Behind the scenes the 3 values could be `published`, `public`, and `hidden`. (Or `True`, `False`, `Null` to be backwards compatible yet maddeningly obscurantist).
 
-
 ## Patreon integration?
 
 https://github.com/naturalcrit/homebrewery/issues/697#issuecomment-972366463

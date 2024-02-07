@@ -143,6 +143,17 @@ More detail:
 
 ## UI scratchings
 
+- URL paths for folder views
+- folders appearing as tiles on userpage
+- folder path appearing on folder-tiles on userpage
+- current folder name/path as a subtitle on userpage
+
+- button on userpage/view for initiating creation of a folder
+- dialog for creating a folder (name, path, etc)
+- dialog for defining "smart rules" for a smart folder
+- button widget on brew/folder tile for adding/moving that brew/folder to a folder (or removing)
+- button on userpage for starting a process of selecting many brews/folders for adding/moving to a folder
+
 How a folder might appear in the userpage:
 ![A wild folder suddenly appears](https://github.com/naturalcrit/homebrewery/assets/2605467/5c424c5e-fc51-427a-b503-0dfff0a9e6ca)
 
@@ -151,7 +162,6 @@ notes:
 - a count of brews within that folder (not counting subfolders)
 - a count of immediate subfolders (not counting deeper)
 - no date created/updated metadata (likely won't be the dates that users expect, e.g. date of most recently edited brew)
-
 
 
 ## Appendix A

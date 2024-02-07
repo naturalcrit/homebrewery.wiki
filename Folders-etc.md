@@ -164,6 +164,8 @@ Things that will need to be visually designed, and also programatically implemen
 - dialog for creating a folder (name, path, etc)
 - dialog for defining "smart rules" for a smart folder
 - button widget on brew/folder tile for adding/moving that brew/folder to a folder (or removing)
+- button widget on folder view for adding/moving that brew/folder to a folder (or removing) 
+
 - button on userpage for starting a process of selecting many brews/folders for adding/moving to a folder
 - button on `/shared/:id` page to facilitate saving that particular brew to a folder (i.e to support bookmarking)
 

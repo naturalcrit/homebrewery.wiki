@@ -13,7 +13,7 @@ here lies a list of related issues that may contain related info, for the purpos
 
 ### Why?
 
-Folders have been suggested for years, as a way to oganize work de-clutter the userpage, and group related documents
+Folders have been suggested for years, as a way to organize work, de-clutter the userpage, and group related documents.
 
 ## Minimum Viable Product (MVP)
 

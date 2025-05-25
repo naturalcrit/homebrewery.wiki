@@ -10,6 +10,8 @@ The chat about folders has brought up many questions and doubts about how to app
 
 here lies a list of related issues that may contain related info, for the purpose of completeness, i will be including all important info from them as well.
 
+[clippings....](https://github.com/naturalcrit/homebrewery/wiki/Folders:-Collected-Clippings)
+
 
 ### Why?
 

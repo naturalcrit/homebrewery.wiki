@@ -30,9 +30,7 @@ The MVP should include:
 Author-specific  
 - opening a link for a non-existant folder should trigger a 404  
 - a brew should be able to be in multiple folders at once  
-- folders can have subfolders of their own  
-- no duplicate names for folders inside the same account 
-  - ... or at least, within the same folder space — thus two separate folders could each contain different subfolders both named "drafts"
+- no duplicate names for folders inside the same view
 - folder should appear in the brew title inside the share and edit pages("Examples: how to make tables")  
 - folders should appear before any brew in the user page  
 
@@ -84,7 +82,7 @@ are private folders publicly viewable?
 - description
 - brewCount
 - put someone else's brews into your folder (e.g. faves, bookmarks, public resources)
-- folders inside folders?
+- folders can have subfolders of their own  
 - move brews from folderA to folderB
 - ability to hit a button to publish all brews inside
 - folder password
